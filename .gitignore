@@ -1,0 +1,28 @@
+# Node
+node_modules/
+.next/
+
+# Python
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded files
+uploads/
+uploaded_files/
