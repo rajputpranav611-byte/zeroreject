@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pyyaml
+rapidfuzz
+indic-transliteration
+python-dotenv
+pytest
+httpx
